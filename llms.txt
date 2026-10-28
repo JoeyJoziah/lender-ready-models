@@ -8,8 +8,13 @@
 - [Multifamily Rent Roll Analyzer](https://lender-ready-models.onrender.com/#rentroll): $69. Loss-to-lease, physical and economic occupancy, lease expirations, in-place versus mark-to-market NOI.
 - [Construction Loan Model](https://lender-ready-models.onrender.com/#construction): $129. Sources and uses, S-curve draw schedule with retainage, interest reserve, permanent-loan takeout test.
 - [Private Credit / Real Estate Debt Fund Model](https://lender-ready-models.onrender.com/#debtfund): $169. Ten-year closed-end debt fund with credit losses, subscription line, fees and a European waterfall.
-- [Bridge-to-Agency Refinance Model](https://lender-ready-models.onrender.com/#bridge): $139. Value-add multifamily bridge loan through an agency takeout.
-- [Self-Storage Acquisition & Lease-Up Underwriting Model](https://lender-ready-models.onrender.com/#storage): $119. Unit mix, absorption, loan sizing and LP/GP returns.
+- [Bridge-to-Agency Refinance Model](https://lender-ready-models.onrender.com/#bridge): $149. Value-add multifamily bridge loan through an agency takeout.
+- [Self-Storage Acquisition & Lease-Up Underwriting Model](https://lender-ready-models.onrender.com/#storage): $129. Unit mix, absorption, loan sizing and LP/GP returns.
+
+## Also in the catalog
+- [NNN / STNL Acquisition & Loan Sizing Model](https://www.efinancialmodels.com/vendor/mcginvs): $99 on eFinancialModels. Single-tenant net lease acquisition with loan sizing.
+- [Lender Intake & Document-Chase Toolkit](https://mcginspark.gumroad.com/l/lender-intake-toolkit): $99 on Gumroad. Deal register, document tracker, chase queue and follow-up templates for private and bridge lenders.
+- [Landlord Ledger](https://payhip.com/b/Umq26): $29 on Payhip. Income, expense, deposit and mileage logs with Schedule E prep for small landlords.
 
 ## Free calculators
 - [Debt yield calculator](https://lender-ready-models.onrender.com/debt-yield-calculator): debt yield on a loan, and the maximum loan under debt yield, DSCR and LTV.
