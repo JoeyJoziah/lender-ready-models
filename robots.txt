@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /tmp-7d84214ca63b/
 
 Sitemap: https://lender-ready-models.onrender.com/sitemap.xml
