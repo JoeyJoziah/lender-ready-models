@@ -28,7 +28,7 @@
 <header class="site-header">
   <div class="wrap header-row">
     <a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><rect x="1.5" y="1.5" width="29" height="29" rx="3" fill="#102A43"/><path d="M7 10h18M7 16h18M7 22h11" stroke="#FFF2CC" stroke-width="2"/><path d="M21 19.5l2.5 2.5 4-5" stroke="#7FD18B" stroke-width="2" fill="none"/></svg><span>Lender Ready Models</span></a>
-    <nav aria-label="Calculators"><ul><li><a href="/debt-yield-calculator/">Debt yield</a></li><li><a href="/loan-to-cost-calculator/">Loan-to-cost</a></li><li><a href="/construction-interest-reserve-calculator/" aria-current="page">Interest reserve</a></li><li><a href="/dscr-loan-sizing-calculator/">DSCR and loan sizing</a></li><li><a href="/1099-threshold-checker/">1099 checker</a></li><li><a href="/no-tax-on-overtime-tips-calculator/">Overtime &amp; tips</a></li></ul></nav>
+    <nav aria-label="Calculators"><ul><li><a href="/debt-yield-calculator/">Debt yield</a></li><li><a href="/loan-to-cost-calculator/">Loan-to-cost</a></li><li><a href="/construction-interest-reserve-calculator/" aria-current="page">Interest reserve</a></li><li><a href="/dscr-loan-sizing-calculator/">DSCR and loan sizing</a></li><li><a href="/1099-threshold-checker/">1099 checker</a></li><li><a href="/no-tax-on-overtime-tips-calculator/">Overtime &amp; tips</a></li><li><a href="/salt-deduction-cap-calculator/">SALT cap</a></li></ul></nav>
   </div>
 </header>
 <main id="main" class="wrap">
@@ -132,10 +132,20 @@
   <p>The same method as this page in a live-formula workbook with a 5&times;5 sensitivity table. Blue cells are inputs; works in Excel and Google Sheets.</p>
   <p><a class="btn primary gumroad-button" href="https://mcginspark.gumroad.com/l/construction-interest-reserve-calculator?wanted=true" rel="noopener">Construction Interest Reserve Calculator (Excel): $39</a></p>
   <p class="small">Instant download via Gumroad. Refundable within 7 days. Estimates for information only, not lending advice.</p>
+  <p class="small">Or get all four CRE calculators (DSCR and loan sizing, debt yield, loan-to-cost, construction interest reserve) as Excel workbooks in one <a class="gumroad-button" href="https://mcginspark.gumroad.com/l/opchm?wanted=true" rel="noopener">CRE Loan Sizing Calculator Pack for $49</a>.</p>
 </section>
     </section>
   </div>
-  <section class="prose" aria-labelledby="method-h">
+    <section class="prose custom-work" aria-labelledby="cw-h">
+    <h2 id="cw-h">Need it built for your deal?</h2>
+    <p>Two fixed-price options, paid up front by card, Apple Pay, Google Pay, Link or Cash App:</p>
+    <ul>
+      <li><strong>Tailoring Sprint, $149, delivered in 72 hours.</strong> We adapt this calculator's workbook to your deal: your rent roll or NOI, your loan terms, your lender's tests. <a href="https://buy.stripe.com/cNi00k2fo2cO44Bf9XgIo03" rel="noopener">Buy the $149 Tailoring Sprint</a></li>
+      <li><strong>Custom Build, $349, delivered in 5 business days.</strong> A lender-style Excel model built to your spec: sources and uses, debt sizing, sensitivities, waterfall or construction draw. <a href="https://buy.stripe.com/aFa8wQaLUg3EeJf5zngIo02" rel="noopener">Buy the $349 Custom Build</a></li>
+    </ul>
+    <p class="small">After payment, reply to your receipt or email your files and notes to thehelp@inkboxmail.com. Modeling software and spreadsheet work only: not a loan offer, lending, tax or investment advice.</p>
+  </section>
+<section class="prose" aria-labelledby="method-h">
     <h2 id="method-h">Method</h2>
     <p><strong>Draws.</strong> Project cost is spent over the draw period. Straight-line spends an equal amount each month. The S-curve uses the cumulative share <code>S(x) = 3x&sup2; - 2x&sup3;</code>, where <code>x</code> is the fraction of the draw period elapsed, so spending starts slowly, peaks mid-build and tapers.</p>
 <p><strong>Equity first.</strong> Sponsor equity pays for costs until it is used up; the loan funds every dollar after that. The origination fee is charged at closing on the full loan amount and, if financed, is advanced at closing and accrues interest.</p>

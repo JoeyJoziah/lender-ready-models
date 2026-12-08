@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SALT Deduction Cap Calculator (2025-2030) | Lender Ready Models</title>
+<meta name="description" content="Free SALT cap calculator for 2025-2030: the $40,000 / $40,400 cap, the 30% phasedown above $500,000 / $505,000 MAGI, the $10,000 floor, married filing separately, and the tax value of your deduction.">
+<link rel="canonical" href="https://lender-ready-models.onrender.com/salt-deduction-cap-calculator/">
+<meta name="theme-color" content="#102A43">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lender Ready Models">
+<meta property="og:title" content="SALT Deduction Cap Calculator (2025-2030) | Lender Ready Models">
+<meta property="og:description" content="The 2025-2030 SALT cap with the MAGI phasedown, the $10,000 floor and MFS rules, worked line by line like the Schedule A worksheet.">
+<meta property="og:url" content="https://lender-ready-models.onrender.com/salt-deduction-cap-calculator/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the SALT deduction cap for 2025 and 2026?","acceptedAnswer":{"@type":"Answer","text":"$40,000 for tax years beginning in 2025 and $40,400 for 2026, half that if married filing separately. For 2027 through 2029 the cap is 101% of the prior year's. From 2030 it returns to $10,000."}},{"@type":"Question","name":"How does the SALT cap phasedown work?","acceptedAnswer":{"@type":"Answer","text":"The cap is reduced by 30% of modified AGI above the threshold: $500,000 for 2025 and $505,000 for 2026, rising 1% a year after that (half the threshold if married filing separately). The reduction cannot take the cap below $10,000 ($5,000 married filing separately)."}},{"@type":"Question","name":"At what income does the SALT cap fall back to $10,000?","acceptedAnswer":{"@type":"Answer","text":"For 2026, at modified AGI of about $606,333 for most filers: $505,000 plus ($40,400 - $10,000) / 0.30. For 2025 it is about $600,000."}},{"@type":"Question","name":"Which taxes count toward the SALT cap?","acceptedAnswer":{"@type":"Answer","text":"State and local real property taxes, personal property taxes, and either income taxes or general sales taxes if you elect sales taxes instead. Foreign real property taxes are not deductible for individuals while the cap applies."}},{"@type":"Question","name":"What is modified AGI for the SALT phasedown?","acceptedAnswer":{"@type":"Answer","text":"Adjusted gross income plus any income excluded under sections 911 (foreign earned income), 931 or 933 (Puerto Rico and possessions income)."}},{"@type":"Question","name":"Does the higher SALT cap help if I take the standard deduction?","acceptedAnswer":{"@type":"Answer","text":"No. The SALT deduction is an itemized deduction. It helps only if your total itemized deductions exceed your standard deduction."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"SALT Deduction Cap Calculator (2025-2030)","url":"https://lender-ready-models.onrender.com/salt-deduction-cap-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<link rel="stylesheet" href="/assets/style-DpcaDVgt.css">
+</head>
+<body data-calc="salt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><rect x="1.5" y="1.5" width="29" height="29" rx="3" fill="#102A43"/><path d="M7 10h18M7 16h18M7 22h11" stroke="#FFF2CC" stroke-width="2"/><path d="M21 19.5l2.5 2.5 4-5" stroke="#7FD18B" stroke-width="2" fill="none"/></svg><span>Lender Ready Models</span></a>
+    <nav aria-label="Calculators"><ul><li><a href="/debt-yield-calculator/">Debt yield</a></li><li><a href="/loan-to-cost-calculator/">Loan-to-cost</a></li><li><a href="/construction-interest-reserve-calculator/">Interest reserve</a></li><li><a href="/dscr-loan-sizing-calculator/">DSCR and loan sizing</a></li><li><a href="/1099-threshold-checker/">1099 checker</a></li><li><a href="/no-tax-on-overtime-tips-calculator/">Overtime &amp; tips</a></li><li><a href="/salt-deduction-cap-calculator/" aria-current="page">SALT cap</a></li></ul></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <h1>SALT Deduction Cap Calculator (2025-2030)</h1>
+  <p class="lede">The cap on itemized state and local tax deductions rose to $40,000 for 2025 and $40,400 for 2026, but it shrinks by 30 cents for every dollar of modified AGI above $500,000 ($505,000 for 2026) and cannot fall below $10,000. Enter your figures to see your cap, how much of your state and local tax you can deduct, and what it is worth.</p>
+  <div class="tax-note" role="note"><strong>Estimate only, not tax advice.</strong> The SALT deduction helps only if you itemize. 2027-2029 amounts are 101% of the prior year as the statute says; the IRS may publish rounded figures.</div>
+  <div class="calc-grid">
+    <section class="sheet inputs-sheet" aria-labelledby="in-h">
+      <h2 id="in-h" class="sheet-tab">Inputs</h2>
+      <form id="salt-form" novalidate>
+        <div class="field"><label for="f-year">Tax year</label>
+          <select id="f-year" class="input"><option>2025</option><option selected>2026</option><option>2027</option><option>2028</option><option>2029</option><option>2030</option></select></div>
+        <div class="field"><label for="f-status">Filing status</label>
+          <select id="f-status" class="input"><option value="mfj" selected>Married filing jointly</option><option value="single">Single</option><option value="hoh">Head of household</option><option value="mfs">Married filing separately</option></select></div>
+        <div class="field"><label for="f-agi">Adjusted gross income (Form 1040, line 11)</label>
+          <span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-agi" type="text" inputmode="decimal" class="input key" value="550000"></span></div>
+        <div class="field"><label for="f-excl">Excluded foreign, Puerto Rico or possessions income <span class="opt">(optional)</span></label>
+          <span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-excl" type="text" inputmode="decimal" class="input" value="0"></span>
+          <p class="hint">Income excluded under IRC §911, 931 or 933. Added to AGI to get modified AGI.</p></div>
+        <div class="field"><label for="f-inc">State and local income tax (or sales tax, if you elect it)</label>
+          <span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-inc" type="text" inputmode="decimal" class="input" value="30000"></span></div>
+        <div class="field"><label for="f-re">State and local real estate tax</label>
+          <span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-re" type="text" inputmode="decimal" class="input" value="18000"></span>
+          <p class="hint">Foreign real property tax does not count.</p></div>
+        <div class="field"><label for="f-pp">Personal property tax <span class="opt">(optional)</span></label>
+          <span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-pp" type="text" inputmode="decimal" class="input" value="1000"></span></div>
+        <div class="field"><label for="f-rate">Your marginal federal income tax rate</label>
+          <select id="f-rate" class="input key"><option>10</option><option>12</option><option>22</option><option>24</option><option>32</option><option selected>35</option><option>37</option></select>
+          <p class="hint">Percent. Used only to estimate what the deduction is worth.</p></div>
+      </form>
+    </section>
+    <section class="sheet results-sheet" aria-labelledby="out-h">
+      <h2 id="out-h" class="sheet-tab">Results</h2>
+      <p class="form-errors" id="form-errors" role="alert"></p>
+      <div id="results" aria-live="polite"><table class="ledger results"><caption class="sr-only">Results</caption><tbody id="rows"></tbody></table><ul class="notices" id="notes"></ul></div>
+      <section class="export" aria-labelledby="export-h">
+        <h2 id="export-h">Get this calculator as an Excel workbook</h2>
+        <p>The same Schedule A worksheet method in a live-formula workbook, with the year table to 2030 and a MAGI sensitivity table. Works in Excel and Google Sheets.</p>
+        <p><a class="btn primary gumroad-button" href="https://mcginspark.gumroad.com/l/ngxhea?wanted=true" rel="noopener">SALT Cap Calculator 2025-2030 (Excel): $19</a></p>
+        <p class="small">Instant download via Gumroad. Refundable within 7 days. Estimate only, not tax advice.</p>
+      </section>
+    </section>
+  </div>
+  <section class="prose" aria-labelledby="how-h">
+    <h2 id="how-h">How it works</h2>
+    <p><strong>The cap.</strong> $40,000 for 2025 and $40,400 for 2026. For 2027 through 2029 it is 101% of the prior year's figure. From 2030 it is a flat <code>$10,000</code> with no phasedown.</p>
+    <p><strong>The phasedown.</strong> If modified AGI is above the threshold ($500,000 for 2025, $505,000 for 2026, then 1% more each year; half that if married filing separately), the cap is reduced by <code>30%</code> of the excess, but not below <code>$10,000</code>.</p>
+    <p><strong>Married filing separately.</strong> Following the Schedule A worksheet, the cap after the phasedown is halved, so it runs from $20,000 ($20,200 for 2026) down to a $5,000 floor.</p>
+    <p><strong>Your deduction.</strong> The smaller of your state and local taxes paid and your cap. What it is worth is that amount times your marginal rate, and only if you itemize.</p>
+  </section>
+  <section class="prose example" aria-labelledby="ex-h">
+    <h2 id="ex-h">Worked example</h2>
+    <p>A married couple filing jointly for 2026 with $550,000 of modified AGI and $49,000 of state income, real estate and personal property tax. They are $45,000 over the $505,000 threshold, so the cap falls by 30% x $45,000 = $13,500, from $40,400 to $26,900.</p>
+    <p>They can deduct $26,900 of their $49,000. At a 35% marginal rate the deduction is worth about $9,415. Between $505,000 and about $606,333 of MAGI, each extra dollar of income also cuts the deduction by 30 cents, adding about 10.5 points to their marginal rate.</p>
+  </section>
+  <section class="prose" aria-labelledby="faq-h">
+    <h2 id="faq-h">Frequently asked questions</h2>
+    <details class="faq"><summary>What is the SALT deduction cap for 2025 and 2026?</summary><p>$40,000 for 2025 and $40,400 for 2026, half that if married filing separately. For 2027 through 2029 the cap is 101% of the prior year's. From 2030 it returns to $10,000.</p></details>
+    <details class="faq"><summary>How does the SALT cap phasedown work?</summary><p>The cap is reduced by 30% of modified AGI above the threshold: $500,000 for 2025 and $505,000 for 2026, rising 1% a year after that (half if married filing separately). It cannot go below $10,000 ($5,000 married filing separately).</p></details>
+    <details class="faq"><summary>At what income does the SALT cap fall back to $10,000?</summary><p>For 2026, at modified AGI of about $606,333 for most filers: $505,000 plus ($40,400 - $10,000) / 0.30. For 2025 it is about $600,000.</p></details>
+    <details class="faq"><summary>Which taxes count toward the SALT cap?</summary><p>State and local real property taxes, personal property taxes, and either income taxes or general sales taxes if you elect sales taxes. Foreign real property taxes are not deductible for individuals while the cap applies.</p></details>
+    <details class="faq"><summary>What is modified AGI for the SALT phasedown?</summary><p>Adjusted gross income plus any income excluded under sections 911, 931 or 933.</p></details>
+    <details class="faq"><summary>Does the higher SALT cap help if I take the standard deduction?</summary><p>No. It helps only if your total itemized deductions exceed your standard deduction.</p></details>
+  </section>
+  <section class="prose" aria-labelledby="src-h">
+    <h2 id="src-h">Sources (as of 2026-12-08)</h2>
+    <ul><li><a href="https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section164&amp;num=0&amp;edition=prelim" rel="noopener">IRC §164(b)(6)-(7) (uscode.house.gov)</a></li><li><a href="https://www.irs.gov/instructions/i1040sca" rel="noopener">2025 Instructions for Schedule A, State and Local Tax Deduction Worksheet (irs.gov)</a></li></ul>
+    <p class="small">Estimate only, not tax advice.</p>
+  </section>
+  <section class="prose" aria-labelledby="more-h">
+    <h2 id="more-h">Other calculators</h2>
+    <ul class="xrefs"><li><a class="xref" href="/no-tax-on-overtime-tips-calculator/">No tax on overtime and tips calculator</a></li><li><a class="xref" href="/1099-threshold-checker/">2026 1099 threshold checker</a></li><li><a class="xref" href="/dscr-loan-sizing-calculator/">DSCR and loan sizing calculator</a></li><li><a class="xref" href="/debt-yield-calculator/">Debt yield calculator</a></li></ul>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer"><strong>Estimates for information only, not tax, financial, lending or investment advice.</strong></p>
+    <p class="small">&copy; 2026 Lender Ready Models. Calculations run in your browser; nothing you enter is sent anywhere.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var CAP={2025:40000,2026:40400},TH={2025:500000,2026:505000};
+  for(var y=2027;y<=2029;y++){CAP[y]=CAP[y-1]*1.01;TH[y]=TH[y-1]*1.01;}
+  function $(i){return document.getElementById(i);}
+  function num(i){var v=parseFloat(String($(i).value).replace(/[$,\s]/g,''));return isFinite(v)?v:NaN;}
+  function usd(v){return (v<0?'-':'')+'$'+Math.round(Math.abs(v)).toLocaleString('en-US');}
+  function calc(){
+    var yr=+$('f-year').value,st=$('f-status').value,mfs=st==='mfs';
+    var agi=num('f-agi'),ex=num('f-excl'),inc=num('f-inc'),re=num('f-re'),pp=num('f-pp'),rate=+$('f-rate').value/100;
+    var bad=[['f-agi',agi],['f-inc',inc],['f-re',re]].filter(function(p){return isNaN(p[1])||p[1]<0;});
+    $('form-errors').textContent=bad.length?'Enter a non-negative number for every required amount.':'';
+    if(bad.length)return;
+    ex=isNaN(ex)?0:ex;pp=isNaN(pp)?0:pp;
+    var magi=agi+ex,paid=inc+re+pp,rows=[],notes=[];
+    var base,thr=0,over=0,red=0,afterFloor,cap;
+    if(yr>=2030){base=10000;afterFloor=10000;notes.push('From 2030 the cap is a flat $10,000 with no income phasedown.');}
+    else{base=CAP[yr];thr=TH[yr]*(mfs?0.5:1);over=Math.max(0,magi-thr);red=0.3*over;afterFloor=Math.max(base-red,10000);}
+    cap=afterFloor*(mfs?0.5:1);
+    var ded=Math.min(paid,cap),lost=paid-ded,floorMagi=yr>=2030?null:thr+(base-10000)/0.3;
+    rows.push(['Modified AGI',usd(magi)],['Cap before phasedown'+(mfs?' (full amount; halved below)':''),usd(base)]);
+    if(yr<2030)rows.push(['MAGI threshold'+(mfs?' (half, MFS)':''),usd(thr)],['MAGI over the threshold',usd(over)],['Phasedown (30% of the excess)',usd(red)]);
+    rows.push(['Your SALT cap',usd(cap),1],['State and local taxes paid',usd(paid)],['Deductible SALT (Schedule A line 5e)',usd(ded),1],['Taxes paid above the cap (not deductible)',usd(lost)],['Estimated value of the deduction at '+Math.round(rate*100)+'%',usd(ded*rate),1]);
+    if(floorMagi!==null)rows.push(['MAGI at which the cap reaches the floor',usd(floorMagi)]);
+    if(red>0&&afterFloor>10000&&paid>cap)notes.push('You are inside the phasedown zone: each extra $1 of MAGI cuts your deduction by '+(mfs?'15':'30')+' cents, about '+(0.3*rate*(mfs?0.5:1)*100).toFixed(1)+' extra points on your marginal rate.');
+    if(afterFloor===10000&&yr<2030)notes.push('Your cap is at the $10,000 floor'+(mfs?' ($5,000 married filing separately)':'')+'.');
+    if(paid<=cap)notes.push('All your state and local taxes fit under the cap.');
+    if(yr>=2027&&yr<=2029)notes.push('2027-2029 amounts are 101% of the prior year as the statute says; the IRS may publish rounded figures.');
+    notes.push('The deduction helps only if your itemized deductions exceed your standard deduction.');
+    $('rows').innerHTML=rows.map(function(r){return '<tr'+(r[2]?' class="strong"':'')+'><th scope="row">'+r[0]+'</th><td class="calc num">'+r[1]+'</td></tr>';}).join('');
+    $('notes').innerHTML=notes.map(function(n){return '<li>'+n+'</li>';}).join('');
+  }
+  document.getElementById('salt-form').addEventListener('input',calc);
+  document.getElementById('salt-form').addEventListener('change',calc);
+  calc();
+})();
+</script>
+<script src="https://gumroad.com/js/gumroad.js" defer></script>
+</body>
+</html>
