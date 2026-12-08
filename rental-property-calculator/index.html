@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rental Property Calculator: Cap Rate, Cash-on-Cash and DSCR | Lender Ready Models</title>
+<meta name="description" content="Free rental property calculator: NOI, cap rate, cash-on-cash return, DSCR, cash flow and break-even occupancy from price, rent, expenses and financing.">
+<link rel="canonical" href="https://lender-ready-models.onrender.com/rental-property-calculator/">
+<meta name="theme-color" content="#102A43">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lender Ready Models">
+<meta property="og:title" content="Rental Property Calculator: Cap Rate, Cash-on-Cash and DSCR | Lender Ready Models">
+<meta property="og:description" content="Free rental property calculator: NOI, cap rate, cash-on-cash return, DSCR, cash flow and break-even occupancy from price, rent, expenses and financing.">
+<meta property="og:url" content="https://lender-ready-models.onrender.com/rental-property-calculator/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a good cap rate for a rental property?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the market, property type and interest rates. The cap rate is NOI divided by price; compare it with recent sales of similar properties and with your borrowing cost rather than with a single rule of thumb."}}, {"@type": "Question", "name": "What is the difference between cap rate and cash-on-cash return?", "acceptedAnswer": {"@type": "Answer", "text": "Cap rate ignores financing: NOI over price. Cash-on-cash includes it: cash flow after debt service over the cash you put in."}}, {"@type": "Question", "name": "What DSCR do lenders require on a rental?", "acceptedAnswer": {"@type": "Answer", "text": "Many DSCR and commercial lenders look for 1.20x to 1.25x, and some residential DSCR programs accept 1.00x. Requirements vary by lender and loan program."}}, {"@type": "Question", "name": "Is the mortgage payment an operating expense?", "acceptedAnswer": {"@type": "Answer", "text": "No. NOI is before debt service. The loan payment is subtracted after NOI to get cash flow."}}, {"@type": "Question", "name": "What is break-even occupancy?", "acceptedAnswer": {"@type": "Answer", "text": "The share of gross scheduled rent you must collect to pay operating expenses and debt service: (operating expenses + debt service) / gross scheduled income."}}, {"@type": "Question", "name": "Does this include taxes and depreciation?", "acceptedAnswer": {"@type": "Answer", "text": "No. It shows year-one cash figures before income tax. Depreciation and tax treatment depend on your situation."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Rental Property Calculator: Cap Rate, Cash-on-Cash and DSCR","url":"https://lender-ready-models.onrender.com/rental-property-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<link rel="stylesheet" href="/assets/style-DpcaDVgt.css">
+</head>
+<body data-calc="rental-property-calculator">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><rect x="1.5" y="1.5" width="29" height="29" rx="3" fill="#102A43"/><path d="M7 10h18M7 16h18M7 22h11" stroke="#FFF2CC" stroke-width="2"/><path d="M21 19.5l2.5 2.5 4-5" stroke="#7FD18B" stroke-width="2" fill="none"/></svg><span>Lender Ready Models</span></a>
+    <nav aria-label="Calculators"><ul><li><a href="/debt-yield-calculator/">Debt yield</a></li><li><a href="/loan-to-cost-calculator/">Loan-to-cost</a></li><li><a href="/construction-interest-reserve-calculator/">Interest reserve</a></li><li><a href="/dscr-loan-sizing-calculator/">DSCR and loan sizing</a></li><li><a href="/1099-threshold-checker/">1099 checker</a></li><li><a href="/no-tax-on-overtime-tips-calculator/">Overtime &amp; tips</a></li><li><a href="/salt-deduction-cap-calculator/">SALT cap</a></li><li><a href="/senior-deduction-calculator/">Senior deduction</a></li><li><a href="/car-loan-interest-deduction-calculator/">Car loan interest</a></li><li><a href="/1031-exchange-deadline-calculator/">1031 deadlines</a></li><li><a href="/rental-property-calculator/" aria-current="page">Rental property</a></li></ul></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <h1>Rental Property Calculator: Cap Rate, Cash-on-Cash and DSCR</h1>
+  <p class="lede">Enter the price, rent, expenses and loan terms for a rental property to get its net operating income, cap rate, cash-on-cash return, debt service coverage ratio and break-even occupancy, the way a lender underwrites it.</p>
+  <div class="tax-note" role="note"><strong>Estimates for information only, not investment advice.</strong> Year-one figures, before income tax.</div>
+  <div class="calc-grid">
+    <section class="sheet inputs-sheet" aria-labelledby="in-h">
+      <h2 id="in-h" class="sheet-tab">Inputs</h2>
+      <form id="calc-form" novalidate>
+<div class="field"><label for="f-price">Purchase price</label><span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-price" type="text" inputmode="decimal" class="input key" value="400000"></span></div>
+<div class="field"><label for="f-rent">Total monthly rent (all units)</label><span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-rent" type="text" inputmode="decimal" class="input key" value="3600"></span></div>
+<div class="field"><label for="f-other">Other monthly income <span class="opt">(optional)</span></label><span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-other" type="text" inputmode="decimal" class="input" value="0"></span><p class="hint">Laundry, parking, pet fees.</p></div>
+<div class="field"><label for="f-vac">Vacancy and credit loss</label><span class="adorn"><input id="f-vac" type="text" inputmode="decimal" class="input" value="5"><span class="post" aria-hidden="true">%</span></span></div>
+<div class="field"><label for="f-tax">Property taxes, per year</label><span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-tax" type="text" inputmode="decimal" class="input" value="6000"></span></div>
+<div class="field"><label for="f-ins">Insurance, per year</label><span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-ins" type="text" inputmode="decimal" class="input" value="2400"></span></div>
+<div class="field"><label for="f-maint">Repairs and maintenance (% of effective income)</label><span class="adorn"><input id="f-maint" type="text" inputmode="decimal" class="input" value="8"><span class="post" aria-hidden="true">%</span></span></div>
+<div class="field"><label for="f-capex">Capital reserves (% of effective income)</label><span class="adorn"><input id="f-capex" type="text" inputmode="decimal" class="input" value="5"><span class="post" aria-hidden="true">%</span></span></div>
+<div class="field"><label for="f-mgmt">Property management (% of effective income)</label><span class="adorn"><input id="f-mgmt" type="text" inputmode="decimal" class="input" value="8"><span class="post" aria-hidden="true">%</span></span></div>
+<div class="field"><label for="f-opx">Other expenses, per year (HOA, utilities, landscaping)</label><span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-opx" type="text" inputmode="decimal" class="input" value="1200"></span></div>
+<div class="field"><label for="f-down">Down payment</label><span class="adorn"><input id="f-down" type="text" inputmode="decimal" class="input" value="25"><span class="post" aria-hidden="true">%</span></span></div>
+<div class="field"><label for="f-rate">Interest rate</label><span class="adorn"><input id="f-rate" type="text" inputmode="decimal" class="input" value="7"><span class="post" aria-hidden="true">%</span></span></div>
+<div class="field"><label for="f-am">Amortization</label><span class="adorn"><input id="f-am" type="text" inputmode="decimal" class="input" value="30"><span class="post" aria-hidden="true">years</span></span></div>
+<div class="field"><label for="f-cc">Closing costs</label><span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-cc" type="text" inputmode="decimal" class="input" value="8000"></span></div>
+<div class="field"><label for="f-rehab">Upfront repairs <span class="opt">(optional)</span></label><span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-rehab" type="text" inputmode="decimal" class="input" value="0"></span></div>
+      </form>
+    </section>
+    <section class="sheet results-sheet" aria-labelledby="out-h">
+      <h2 id="out-h" class="sheet-tab">Results</h2>
+      <p class="form-errors" id="form-errors" role="alert"></p>
+      <div id="results" aria-live="polite"><table class="ledger results"><caption class="sr-only">Results</caption><tbody id="rows"></tbody></table><ul class="notices" id="notes"></ul></div>
+      <section class="export" aria-labelledby="export-h">
+        <h2 id="export-h">Want this underwritten properly?</h2>
+        <p>We build lender-style rental models to your numbers: rent roll, expense detail, debt sizing at your lender's DSCR and LTV, and a 5-year cash flow with sensitivities.</p>
+        <p><a class="btn primary" href="https://buy.stripe.com/cNi00k2fo2cO44Bf9XgIo03" rel="noopener">Tailoring Sprint, 72 hours: $149</a> <a class="btn" href="https://buy.stripe.com/aFa8wQaLUg3EeJf5zngIo02" rel="noopener">Custom Build, 5 business days: $349</a></p>
+        <p class="small">Paid up front by card, Apple Pay, Google Pay, Link or Cash App. After payment, email your files to thehelp@inkboxmail.com. Modeling work only, not investment or lending advice.</p>
+      </section>
+    </section>
+  </div>
+  <section class="prose" aria-labelledby="how-h">
+    <h2 id="how-h">How it works</h2>
+    <p><strong>NOI.</strong> Gross scheduled rent and other income, less vacancy, gives effective gross income. Subtract operating expenses: taxes, insurance, repairs, capital reserves, management and other costs. Debt service is not an operating expense.</p><p><strong>Cap rate</strong> = NOI / purchase price. <strong>Cash-on-cash</strong> = (NOI - annual debt service) / cash invested, where cash invested is the down payment plus closing costs and upfront repairs.</p><p><strong>DSCR</strong> = NOI / annual debt service, the ratio DSCR and commercial lenders size loans on. <strong>Break-even occupancy</strong> = (operating expenses + debt service) / gross scheduled income: the occupancy at which the property just covers its costs.</p>
+  </section>
+  <section class="prose example" aria-labelledby="ex-h">
+    <h2 id="ex-h">Worked example</h2>
+    <p>A $400,000 duplex renting for $3,600 a month, 5% vacancy, $6,000 of taxes, $2,400 of insurance, $1,200 of other expenses, and 21% of effective income for repairs, reserves and management. Effective income is $41,040, expenses $18,218, so NOI is about $22,822: a 5.71% cap rate.</p><p>With 25% down at 7% over 30 years, the $300,000 loan costs about $23,951 a year, so DSCR is 0.95x and cash flow is about -$1,129 on $108,000 invested (-1.05% cash-on-cash). At these assumptions the rent does not carry the debt.</p>
+  </section>
+  <section class="prose" aria-labelledby="faq-h">
+    <h2 id="faq-h">Frequently asked questions</h2>
+    <details class="faq"><summary>What is a good cap rate for a rental property?</summary><p>It depends on the market, property type and interest rates. The cap rate is NOI divided by price; compare it with recent sales of similar properties and with your borrowing cost rather than with a single rule of thumb.</p></details><details class="faq"><summary>What is the difference between cap rate and cash-on-cash return?</summary><p>Cap rate ignores financing: NOI over price. Cash-on-cash includes it: cash flow after debt service over the cash you put in.</p></details><details class="faq"><summary>What DSCR do lenders require on a rental?</summary><p>Many DSCR and commercial lenders look for 1.20x to 1.25x, and some residential DSCR programs accept 1.00x. Requirements vary by lender and loan program.</p></details><details class="faq"><summary>Is the mortgage payment an operating expense?</summary><p>No. NOI is before debt service. The loan payment is subtracted after NOI to get cash flow.</p></details><details class="faq"><summary>What is break-even occupancy?</summary><p>The share of gross scheduled rent you must collect to pay operating expenses and debt service: (operating expenses + debt service) / gross scheduled income.</p></details><details class="faq"><summary>Does this include taxes and depreciation?</summary><p>No. It shows year-one cash figures before income tax. Depreciation and tax treatment depend on your situation.</p></details>
+  </section>
+  <section class="prose" aria-labelledby="src-h">
+    <h2 id="src-h">Sources (as of 2026-12-08)</h2>
+    <ul><li><a href="/debt-yield-vs-dscr-vs-ltv-how-lenders-size-a-loan" rel="noopener">Debt yield vs DSCR vs LTV: how lenders size a loan</a></li><li><a href="/break-even-occupancy-and-stress-testing-a-loan" rel="noopener">Break-even occupancy and stress-testing a loan</a></li></ul>
+    <p class="small">Estimates for information only, not investment advice.</p>
+  </section>
+  <section class="prose" aria-labelledby="more-h">
+    <h2 id="more-h">Other calculators</h2>
+    <ul class="xrefs"><li><a class="xref" href="/dscr-loan-sizing-calculator/">DSCR and loan sizing calculator</a></li><li><a class="xref" href="/1031-exchange-deadline-calculator/">1031 exchange deadline calculator</a></li><li><a class="xref" href="/debt-yield-calculator/">Debt yield calculator</a></li></ul>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer"><strong>Estimates for information only, not tax, financial, lending or investment advice.</strong></p>
+    <p class="small">&copy; 2026 Lender Ready Models. Calculations run in your browser; nothing you enter is sent anywhere.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  function $(i){return document.getElementById(i);}
+  function num(i){var v=parseFloat(String($(i).value).replace(/[$,%\s]/g,''));return isFinite(v)?v:NaN;}
+  function usd(v){return (v<0?'-':'')+'$'+Math.round(Math.abs(v)).toLocaleString('en-US');}
+  function show(rows,notes){$('rows').innerHTML=rows.map(function(r){return '<tr'+(r[2]?' class="strong"':'')+'><th scope="row">'+r[0]+'</th><td class="calc num">'+r[1]+'</td></tr>';}).join('');$('notes').innerHTML=notes.map(function(x){return '<li>'+x+'</li>';}).join('');}
+  function pc(v){return (v*100).toFixed(2)+'%';}
+  function calc(){
+    var g=function(i){var v=num(i);return isNaN(v)?0:v;};
+    var price=num('f-price'),rent=num('f-rent');
+    if(!(price>0)||!(rent>=0)||isNaN(rent)){$('form-errors').textContent='Enter the purchase price and monthly rent.';return;}
+    $('form-errors').textContent='';
+    var gsi=(rent+g('f-other'))*12,egi=gsi*(1-g('f-vac')/100),varx=egi*(g('f-maint')+g('f-capex')+g('f-mgmt'))/100,fixed=g('f-tax')+g('f-ins')+g('f-opx'),opex=varx+fixed,noi=egi-opex;
+    var loan=price*(1-g('f-down')/100),r=g('f-rate')/1200,n=g('f-am')*12,pmt=loan<=0?0:(r>0?loan*r/(1-Math.pow(1+r,-n)):loan/n),ds=pmt*12;
+    var cash=price-loan+g('f-cc')+g('f-rehab'),cf=noi-ds,dscr=ds>0?noi/ds:null,beo=gsi>0?(opex+ds)/gsi:null,notes=[];
+    show([['Gross scheduled income',usd(gsi)],['Effective gross income (after vacancy)',usd(egi)],['Operating expenses',usd(opex)],['Net operating income (NOI)',usd(noi),1],['Cap rate (NOI / price)',pc(noi/price),1],['Gross rent multiplier',(price/gsi).toFixed(2)+'x'],['Loan amount',usd(loan)],['Annual debt service',usd(ds)],['DSCR (NOI / debt service)',dscr===null?'n/a':dscr.toFixed(2)+'x'],['Cash flow before tax',usd(cf),1],['Cash invested (down payment, closing, repairs)',usd(cash)],['Cash-on-cash return',cash>0?pc(cf/cash):'n/a',1],['Break-even occupancy',beo===null?'n/a':pc(beo)],['Operating expense ratio',egi>0?pc(opex/egi):'n/a']],
+      notes.concat(dscr!==null&&dscr<1.2?['DSCR is under 1.20x, below what many DSCR and commercial lenders require; a lender may cut the loan.']:[],cf<0?['Negative cash flow: the property needs cash from you every year at these assumptions.']:[],['Year-one figures before income tax and depreciation. Estimates for information only, not investment advice.']));
+  }
+  $('calc-form').addEventListener('input',calc);$('calc-form').addEventListener('change',calc);calc();
+})();
+</script>
+<script src="https://gumroad.com/js/gumroad.js" defer></script>
+</body>
+</html>
