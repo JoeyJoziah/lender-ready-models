@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Debt Yield Calculator for Commercial Real Estate Loans | Lender Ready Models</title>
+<meta name="description" content="Calculate debt yield (NOI divided by loan amount), test it against a lender minimum, and find the largest loan that clears the hurdle.">
+<link rel="canonical" href="https://lender-ready-models.onrender.com/debt-yield-calculator/">
+<meta name="theme-color" content="#102A43">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lender Ready Models">
+<meta property="og:title" content="Debt Yield Calculator for Commercial Real Estate Loans | Lender Ready Models">
+<meta property="og:description" content="Calculate debt yield (NOI divided by loan amount), test it against a lender minimum, and find the largest loan that clears the hurdle.">
+<meta property="og:url" content="https://lender-ready-models.onrender.com/debt-yield-calculator/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is debt yield?","acceptedAnswer":{"@type":"Answer","text":"Debt yield is annual net operating income divided by the loan amount. It shows the return a lender would earn on its loan if it took the property back on day one."}},{"@type":"Question","name":"Why do lenders use debt yield as well as DSCR?","acceptedAnswer":{"@type":"Answer","text":"DSCR depends on the interest rate and amortization, so a low rate or a long amortization can make a large loan look safe. Debt yield ignores both, so it caps leverage regardless of how the debt is priced."}},{"@type":"Question","name":"What is a typical minimum debt yield?","acceptedAnswer":{"@type":"Answer","text":"It varies by lender, property type, market and the rate environment. Ask the lender for its current hurdle; this calculator lets you test any minimum you are quoted."}},{"@type":"Question","name":"Should I use in-place or stabilized NOI?","acceptedAnswer":{"@type":"Answer","text":"Use the NOI the lender will underwrite. For a stabilized asset that is usually in-place NOI adjusted for vacancy, management and reserves; for a transitional asset some lenders size on in-place NOI and others on a projected figure."}},{"@type":"Question","name":"Does debt yield include the interest rate?","acceptedAnswer":{"@type":"Answer","text":"No. Debt yield uses only NOI and loan amount. Use the DSCR and loan sizing calculator to see how rate and amortization change the loan."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Debt Yield Calculator for Commercial Real Estate Loans","url":"https://lender-ready-models.onrender.com/debt-yield-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lender Ready Models","item":"https://lender-ready-models.onrender.com/"},{"@type":"ListItem","position":2,"name":"Debt yield calculator","item":"https://lender-ready-models.onrender.com/debt-yield-calculator/"}]}</script>
+  <script type="module" crossorigin src="/assets/styles-B5Qt9EMX.js"></script>
+  <script type="module" crossorigin src="/assets/form1099-YPeCHfOE.js"></script>
+  <script type="module" crossorigin src="/assets/registry-BxhhWPgN.js"></script>
+  <script type="module" crossorigin src="/assets/main-CLRA2QLV.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/style-DpcaDVgt.css">
+</head>
+<body data-calc="debt-yield">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><rect x="1.5" y="1.5" width="29" height="29" rx="3" fill="#102A43"/><path d="M7 10h18M7 16h18M7 22h11" stroke="#FFF2CC" stroke-width="2"/><path d="M21 19.5l2.5 2.5 4-5" stroke="#7FD18B" stroke-width="2" fill="none"/></svg><span>Lender Ready Models</span></a>
+    <nav aria-label="Calculators"><ul><li><a href="/debt-yield-calculator/" aria-current="page">Debt yield</a></li><li><a href="/loan-to-cost-calculator/">Loan-to-cost</a></li><li><a href="/construction-interest-reserve-calculator/">Interest reserve</a></li><li><a href="/dscr-loan-sizing-calculator/">DSCR and loan sizing</a></li><li><a href="/1099-threshold-checker/">1099 checker</a></li><li><a href="/no-tax-on-overtime-tips-calculator/">Overtime &amp; tips</a></li></ul></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <h1>Debt yield calculator</h1>
+  <p class="lede">Debt yield is net operating income divided by the loan amount. It ignores rate and amortization, which is why lenders use it as a floor that cannot be gamed with cheap debt or a long amortization.</p>
+  <p class="disclaimer-inline">Estimates for information only, not financial, lending or investment advice.</p>
+  <div class="calc-grid">
+    <section class="sheet inputs-sheet" aria-labelledby="in-h">
+      <h2 id="in-h" class="sheet-tab">Inputs</h2>
+      <form id="calc-form" novalidate>
+        <div class="field" data-field="noi">
+  <label for="f-noi">Net operating income (annual)</label>
+  <span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-noi" name="noi" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" class="input key" value="750000" aria-describedby="f-noi-hint f-noi-err" required></span>
+  <p class="hint" id="f-noi-hint">Underwritten, stabilized NOI.</p>
+  <p class="err" id="f-noi-err" role="alert"></p>
+</div>
+<div class="field" data-field="loanAmount">
+  <label for="f-loanAmount">Loan amount</label>
+  <span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-loanAmount" name="loanAmount" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" class="input" value="8000000" aria-describedby="f-loanAmount-err" required></span>
+  
+  <p class="err" id="f-loanAmount-err" role="alert"></p>
+</div>
+<div class="field" data-field="minDebtYieldPct">
+  <label for="f-minDebtYieldPct">Lender minimum debt yield <span class="opt">(optional)</span></label>
+  <span class="adorn"><input id="f-minDebtYieldPct" name="minDebtYieldPct" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" class="input" value="9" aria-describedby="f-minDebtYieldPct-hint f-minDebtYieldPct-err"><span class="post" aria-hidden="true">%</span></span>
+  <p class="hint" id="f-minDebtYieldPct-hint">Optional. Leave blank to skip the test.</p>
+  <p class="err" id="f-minDebtYieldPct-err" role="alert"></p>
+</div>
+      </form>
+    </section>
+    <section class="sheet results-sheet" aria-labelledby="out-h">
+      <h2 id="out-h" class="sheet-tab">Results</h2>
+      <p class="form-errors" id="form-errors" role="alert"></p>
+      <div id="results"><table class="ledger results"><caption class="sr-only">Results</caption><tbody><tr data-row="0" class="strong"><th scope="row">Debt yield</th><td class="calc num">9.38%</td></tr>
+<tr data-row="1"><th scope="row">Meets minimum</th><td class="calc num">Yes</td></tr>
+<tr data-row="2"><th scope="row">Cushion vs minimum</th><td class="calc num">0.38 pp</td></tr>
+<tr data-row="3"><th scope="row">Max loan at minimum debt yield</th><td class="calc num">$8,333,333</td></tr></tbody></table></div>
+      
+      <section class="export" aria-labelledby="export-h">
+  <h2 id="export-h">Get this calculator as an Excel workbook</h2>
+  <p>The same method as this page in a live-formula workbook with a 5&times;5 sensitivity table. Blue cells are inputs; works in Excel and Google Sheets.</p>
+  <p><a class="btn primary" href="https://mcginspark.gumroad.com/l/wkuzw" rel="noopener">Debt Yield Calculator (Excel): $19</a></p>
+  <p class="small">Instant download via Gumroad. Refundable within 7 days. Estimates for information only, not lending advice.</p>
+</section>
+    </section>
+  </div>
+  <section class="prose" aria-labelledby="method-h">
+    <h2 id="method-h">Method</h2>
+    <p><code>Debt yield = NOI / Loan amount</code>, expressed as a percentage.</p>
+<p>If you enter a lender minimum, the calculator also solves for the largest loan that still meets it: <code>Max loan = NOI / Minimum debt yield</code>. The cushion is the difference between your debt yield and the minimum, in percentage points.</p>
+<p>Use underwritten NOI, the figure a lender would use after vacancy, management and reserves, not the trailing figure from an offering memorandum.</p>
+  </section>
+  <section class="prose example" aria-labelledby="ex-h">
+    <h2 id="ex-h">Worked example</h2>
+    <p>A property with $750,000 of NOI and an $8,000,000 loan has a debt yield of $750,000 / $8,000,000 = 9.38%.</p>
+<p>Against a 9.00% minimum the cushion is 0.38 percentage points, and the largest loan that clears 9.00% is $750,000 / 9.00% = $8,333,333.</p>
+    <p class="small">These are the default inputs above; the figures are produced by the same engine that runs the calculator.</p>
+  </section>
+  <section class="prose" aria-labelledby="faq-h">
+    <h2 id="faq-h">Frequently asked questions</h2>
+    <details class="faq"><summary>What is debt yield?</summary><p>Debt yield is annual net operating income divided by the loan amount. It shows the return a lender would earn on its loan if it took the property back on day one.</p></details>
+<details class="faq"><summary>Why do lenders use debt yield as well as DSCR?</summary><p>DSCR depends on the interest rate and amortization, so a low rate or a long amortization can make a large loan look safe. Debt yield ignores both, so it caps leverage regardless of how the debt is priced.</p></details>
+<details class="faq"><summary>What is a typical minimum debt yield?</summary><p>It varies by lender, property type, market and the rate environment. Ask the lender for its current hurdle; this calculator lets you test any minimum you are quoted.</p></details>
+<details class="faq"><summary>Should I use in-place or stabilized NOI?</summary><p>Use the NOI the lender will underwrite. For a stabilized asset that is usually in-place NOI adjusted for vacancy, management and reserves; for a transitional asset some lenders size on in-place NOI and others on a projected figure.</p></details>
+<details class="faq"><summary>Does debt yield include the interest rate?</summary><p>No. Debt yield uses only NOI and loan amount. Use the DSCR and loan sizing calculator to see how rate and amortization change the loan.</p></details>
+  </section>
+  <section class="prose" aria-labelledby="more-h">
+    <h2 id="more-h">Related calculators</h2>
+    <ul class="xrefs"><li><a class="xref" href="/loan-to-cost-calculator/">Loan-to-cost calculator</a></li><li><a class="xref" href="/construction-interest-reserve-calculator/">Construction interest reserve calculator</a></li><li><a class="xref" href="/dscr-loan-sizing-calculator/">DSCR and loan sizing calculator</a></li><li><a class="xref" href="/1099-threshold-checker/">2026 1099 threshold checker</a></li><li><a class="xref" href="/no-tax-on-overtime-tips-calculator/">No Tax on Overtime and Tips Calculator (2025-2028)</a></li></ul>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer"><strong>Estimates for information only, not financial, lending or investment advice.</strong></p>
+    <p>Exports are calculator software output: a report of your own inputs and results. Not a loan offer, pre-qualification, lending advice or mortgage consulting. Exports are refundable within 7 days, no questions asked.</p>
+    <p class="legend" aria-label="Color legend">
+      <span class="sw sw-input">Blue text</span> inputs
+      <span class="sw sw-key">Yellow fill</span> key assumptions
+      <span class="sw sw-calc">Black</span> calculated
+      <span class="sw sw-link">Green</span> cross-references
+    </p>
+    <p class="small">&copy; 2026 Lender Ready Models. Calculations run in your browser; inputs are sent only if you buy an export.</p>
+  </div>
+</footer>
+</body>
+</html>

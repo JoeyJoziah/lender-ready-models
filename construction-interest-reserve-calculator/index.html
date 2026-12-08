@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Construction Loan Interest Reserve Calculator with Draw Schedule | Lender Ready Models</title>
+<meta name="description" content="Size a construction loan interest reserve over a monthly draw schedule, with equity first, S-curve or straight-line draws, and a financed origination fee.">
+<link rel="canonical" href="https://lender-ready-models.onrender.com/construction-interest-reserve-calculator/">
+<meta name="theme-color" content="#102A43">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lender Ready Models">
+<meta property="og:title" content="Construction Loan Interest Reserve Calculator with Draw Schedule | Lender Ready Models">
+<meta property="og:description" content="Size a construction loan interest reserve over a monthly draw schedule, with equity first, S-curve or straight-line draws, and a financed origination fee.">
+<meta property="og:url" content="https://lender-ready-models.onrender.com/construction-interest-reserve-calculator/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a construction interest reserve?","acceptedAnswer":{"@type":"Answer","text":"It is a portion of the loan set aside to pay interest during construction, when the property produces little or no income. Each month the lender advances interest from the reserve instead of billing the borrower."}},{"@type":"Question","name":"Why is the interest reserve circular?","acceptedAnswer":{"@type":"Answer","text":"If the loan funds its own interest, the reserve makes the loan bigger, a bigger loan accrues more interest, and the fee (a percentage of the loan) grows too. The calculator iterates until the numbers stop moving."}},{"@type":"Question","name":"S-curve or straight-line draws?","acceptedAnswer":{"@type":"Answer","text":"Most ground-up projects spend slowly during mobilization, fastest during vertical construction, and slowly during finishes, which is the S-curve shape. Straight-line is simpler and produces a higher reserve, so it is the more conservative assumption."}},{"@type":"Question","name":"Why does equity-first lower the reserve?","acceptedAnswer":{"@type":"Answer","text":"Because the loan is not drawn until equity is spent, the balance is outstanding for fewer months. The calculator shows the first month the loan funds costs."}},{"@type":"Question","name":"Does this include extension periods or lease-up?","acceptedAnswer":{"@type":"Answer","text":"Set the loan term longer than the draw period to model months after completion when interest still accrues on the fully drawn balance. Extension options and their fees are not modeled separately."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Construction Loan Interest Reserve Calculator with Draw Schedule","url":"https://lender-ready-models.onrender.com/construction-interest-reserve-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lender Ready Models","item":"https://lender-ready-models.onrender.com/"},{"@type":"ListItem","position":2,"name":"Construction interest reserve calculator","item":"https://lender-ready-models.onrender.com/construction-interest-reserve-calculator/"}]}</script>
+  <script type="module" crossorigin src="/assets/styles-B5Qt9EMX.js"></script>
+  <script type="module" crossorigin src="/assets/form1099-YPeCHfOE.js"></script>
+  <script type="module" crossorigin src="/assets/registry-BxhhWPgN.js"></script>
+  <script type="module" crossorigin src="/assets/main-CLRA2QLV.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/style-DpcaDVgt.css">
+</head>
+<body data-calc="construction-interest-reserve">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><rect x="1.5" y="1.5" width="29" height="29" rx="3" fill="#102A43"/><path d="M7 10h18M7 16h18M7 22h11" stroke="#FFF2CC" stroke-width="2"/><path d="M21 19.5l2.5 2.5 4-5" stroke="#7FD18B" stroke-width="2" fill="none"/></svg><span>Lender Ready Models</span></a>
+    <nav aria-label="Calculators"><ul><li><a href="/debt-yield-calculator/">Debt yield</a></li><li><a href="/loan-to-cost-calculator/">Loan-to-cost</a></li><li><a href="/construction-interest-reserve-calculator/" aria-current="page">Interest reserve</a></li><li><a href="/dscr-loan-sizing-calculator/">DSCR and loan sizing</a></li><li><a href="/1099-threshold-checker/">1099 checker</a></li><li><a href="/no-tax-on-overtime-tips-calculator/">Overtime &amp; tips</a></li></ul></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <h1>Construction interest reserve calculator</h1>
+  <p class="lede">A construction loan is drawn over time, so interest accrues on a rising balance. When the loan also funds its own interest and fee, the reserve, the fee and the loan amount all depend on one another. This calculator solves that loop to the cent.</p>
+  <p class="disclaimer-inline">Estimates for information only, not financial, lending or investment advice.</p>
+  <div class="calc-grid">
+    <section class="sheet inputs-sheet" aria-labelledby="in-h">
+      <h2 id="in-h" class="sheet-tab">Inputs</h2>
+      <form id="calc-form" novalidate>
+        <div class="field" data-field="projectCost">
+  <label for="f-projectCost">Project cost before financing costs</label>
+  <span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-projectCost" name="projectCost" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" class="input key" value="10000000" aria-describedby="f-projectCost-hint f-projectCost-err" required></span>
+  <p class="hint" id="f-projectCost-hint">Land, hard and soft costs. Excludes the interest reserve and the loan fee.</p>
+  <p class="err" id="f-projectCost-err" role="alert"></p>
+</div>
+<div class="field" data-field="mode">
+  <label for="f-mode">Size the loan by</label>
+  <select id="f-mode" name="mode" class="input" aria-describedby="f-mode-err"><option value="ltc" selected>Target LTC</option><option value="amount">Fixed loan amount</option></select>
+  
+  <p class="err" id="f-mode-err" role="alert"></p>
+</div>
+<div class="field" data-field="ltcTargetPct" data-show-field="mode" data-show-equals="ltc">
+  <label for="f-ltcTargetPct">Target LTC (of total cost incl. financing)</label>
+  <span class="adorn"><input id="f-ltcTargetPct" name="ltcTargetPct" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" class="input key" value="65" aria-describedby="f-ltcTargetPct-err" required><span class="post" aria-hidden="true">%</span></span>
+  
+  <p class="err" id="f-ltcTargetPct-err" role="alert"></p>
+</div>
+<div class="field" data-field="loanAmount" data-show-field="mode" data-show-equals="amount" hidden>
+  <label for="f-loanAmount">Loan amount</label>
+  <span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-loanAmount" name="loanAmount" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" class="input" value="7000000" aria-describedby="f-loanAmount-err" required></span>
+  
+  <p class="err" id="f-loanAmount-err" role="alert"></p>
+</div>
+<div class="field" data-field="ratePct">
+  <label for="f-ratePct">Interest rate (annual)</label>
+  <span class="adorn"><input id="f-ratePct" name="ratePct" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" class="input key" value="8" aria-describedby="f-ratePct-err" required><span class="post" aria-hidden="true">%</span></span>
+  
+  <p class="err" id="f-ratePct-err" role="alert"></p>
+</div>
+<div class="field" data-field="termMonths">
+  <label for="f-termMonths">Loan term (months)</label>
+  <span class="adorn"><input id="f-termMonths" name="termMonths" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" class="input" value="18" aria-describedby="f-termMonths-err" required><span class="post" aria-hidden="true">mo</span></span>
+  
+  <p class="err" id="f-termMonths-err" role="alert"></p>
+</div>
+<div class="field" data-field="drawMonths">
+  <label for="f-drawMonths">Construction draw period (months) <span class="opt">(optional)</span></label>
+  <span class="adorn"><input id="f-drawMonths" name="drawMonths" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" class="input" value="" aria-describedby="f-drawMonths-hint f-drawMonths-err"><span class="post" aria-hidden="true">mo</span></span>
+  <p class="hint" id="f-drawMonths-hint">Optional. Defaults to the loan term.</p>
+  <p class="err" id="f-drawMonths-err" role="alert"></p>
+</div>
+<div class="field" data-field="drawCurve">
+  <label for="f-drawCurve">Draw curve</label>
+  <select id="f-drawCurve" name="drawCurve" class="input" aria-describedby="f-drawCurve-err"><option value="s-curve" selected>S-curve (slow start, fast middle, slow finish)</option><option value="straight-line">Straight-line (equal monthly draws)</option></select>
+  
+  <p class="err" id="f-drawCurve-err" role="alert"></p>
+</div>
+<div class="field" data-field="originationFeePct">
+  <label for="f-originationFeePct">Origination fee</label>
+  <span class="adorn"><input id="f-originationFeePct" name="originationFeePct" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" class="input" value="1" aria-describedby="f-originationFeePct-err" required><span class="post" aria-hidden="true">%</span></span>
+  
+  <p class="err" id="f-originationFeePct-err" role="alert"></p>
+</div>
+<div class="field" data-field="fundInterestFromLoan">
+  <label for="f-fundInterestFromLoan">Interest funded from the loan (reserve)</label>
+  <select id="f-fundInterestFromLoan" name="fundInterestFromLoan" class="input" aria-describedby="f-fundInterestFromLoan-err"><option value="yes" selected>Yes</option><option value="no">No</option></select>
+  
+  <p class="err" id="f-fundInterestFromLoan-err" role="alert"></p>
+</div>
+<div class="field" data-field="fundFeeFromLoan">
+  <label for="f-fundFeeFromLoan">Origination fee funded from the loan</label>
+  <select id="f-fundFeeFromLoan" name="fundFeeFromLoan" class="input" aria-describedby="f-fundFeeFromLoan-err"><option value="yes" selected>Yes</option><option value="no">No</option></select>
+  
+  <p class="err" id="f-fundFeeFromLoan-err" role="alert"></p>
+</div>
+      </form>
+    </section>
+    <section class="sheet results-sheet" aria-labelledby="out-h">
+      <h2 id="out-h" class="sheet-tab">Results</h2>
+      <p class="form-errors" id="form-errors" role="alert"></p>
+      <div id="results"><table class="ledger results"><caption class="sr-only">Results</caption><tbody><tr data-row="0" class="strong"><th scope="row">Loan amount</th><td class="calc num">$6,747,983</td></tr>
+<tr data-row="1" class="strong"><th scope="row">Interest reserve</th><td class="calc num">$314,033</td></tr>
+<tr data-row="2"><th scope="row">Total interest over term</th><td class="calc num">$314,033</td></tr>
+<tr data-row="3"><th scope="row">Origination fee</th><td class="calc num">$67,480</td></tr>
+<tr data-row="4"><th scope="row">Total project cost (uses)</th><td class="calc num">$10,381,513</td></tr>
+<tr data-row="5"><th scope="row">Sponsor equity</th><td class="calc num">$3,633,529</td></tr>
+<tr data-row="6"><th scope="row">Loan-to-cost</th><td class="calc num">65.00%</td></tr>
+<tr data-row="7"><th scope="row">Equity share of cost</th><td class="calc num">35.00%</td></tr>
+<tr data-row="8"><th scope="row">First month the loan funds costs</th><td class="calc num">8</td></tr></tbody></table></div>
+      <details class="schedule" id="schedule">
+  <summary>Monthly draw schedule</summary>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Monthly draw schedule">
+  <table class="ledger"><thead><tr><th scope="col">Month</th><th scope="col">Cost draw</th><th scope="col">Equity funded</th><th scope="col">Loan-funded cost</th><th scope="col">Interest accrued</th><th scope="col">Fee / interest advanced</th><th scope="col">Loan balance</th></tr></thead>
+  <tbody id="schedule-body"><tr><td class="num">0</td><td class="num">$0</td><td class="num">$0</td><td class="num">$0</td><td class="num">$0</td><td class="num">$67,480</td><td class="num">$67,480</td></tr><tr><td class="num">1</td><td class="num">$89,163</td><td class="num">$89,163</td><td class="num">$0</td><td class="num">$450</td><td class="num">$450</td><td class="num">$67,930</td></tr><tr><td class="num">2</td><td class="num">$253,772</td><td class="num">$253,772</td><td class="num">$0</td><td class="num">$453</td><td class="num">$453</td><td class="num">$68,383</td></tr><tr><td class="num">3</td><td class="num">$397,805</td><td class="num">$397,805</td><td class="num">$0</td><td class="num">$456</td><td class="num">$456</td><td class="num">$68,838</td></tr><tr><td class="num">4</td><td class="num">$521,262</td><td class="num">$521,262</td><td class="num">$0</td><td class="num">$459</td><td class="num">$459</td><td class="num">$69,297</td></tr><tr><td class="num">5</td><td class="num">$624,143</td><td class="num">$624,143</td><td class="num">$0</td><td class="num">$462</td><td class="num">$462</td><td class="num">$69,759</td></tr><tr><td class="num">6</td><td class="num">$706,447</td><td class="num">$706,447</td><td class="num">$0</td><td class="num">$465</td><td class="num">$465</td><td class="num">$70,224</td></tr><tr><td class="num">7</td><td class="num">$768,176</td><td class="num">$768,176</td><td class="num">$0</td><td class="num">$468</td><td class="num">$468</td><td class="num">$70,693</td></tr><tr><td class="num">8</td><td class="num">$809,328</td><td class="num">$272,761</td><td class="num">$536,567</td><td class="num">$4,048</td><td class="num">$4,048</td><td class="num">$611,308</td></tr><tr><td class="num">9</td><td class="num">$829,904</td><td class="num">$0</td><td class="num">$829,904</td><td class="num">$9,608</td><td class="num">$9,608</td><td class="num">$1,450,820</td></tr><tr><td class="num">10</td><td class="num">$829,904</td><td class="num">$0</td><td class="num">$829,904</td><td class="num">$15,205</td><td class="num">$15,205</td><td class="num">$2,295,928</td></tr><tr><td class="num">11</td><td class="num">$809,328</td><td class="num">$0</td><td class="num">$809,328</td><td class="num">$20,702</td><td class="num">$20,702</td><td class="num">$3,125,958</td></tr><tr><td class="num">12</td><td class="num">$768,176</td><td class="num">$0</td><td class="num">$768,176</td><td class="num">$25,961</td><td class="num">$25,961</td><td class="num">$3,920,094</td></tr><tr><td class="num">13</td><td class="num">$706,447</td><td class="num">$0</td><td class="num">$706,447</td><td class="num">$30,844</td><td class="num">$30,844</td><td class="num">$4,657,385</td></tr><tr><td class="num">14</td><td class="num">$624,143</td><td class="num">$0</td><td class="num">$624,143</td><td class="num">$35,210</td><td class="num">$35,210</td><td class="num">$5,316,738</td></tr><tr><td class="num">15</td><td class="num">$521,262</td><td class="num">$0</td><td class="num">$521,262</td><td class="num">$38,920</td><td class="num">$38,920</td><td class="num">$5,876,920</td></tr><tr><td class="num">16</td><td class="num">$397,805</td><td class="num">$0</td><td class="num">$397,805</td><td class="num">$41,832</td><td class="num">$41,832</td><td class="num">$6,316,557</td></tr><tr><td class="num">17</td><td class="num">$253,772</td><td class="num">$0</td><td class="num">$253,772</td><td class="num">$43,802</td><td class="num">$43,802</td><td class="num">$6,614,131</td></tr><tr><td class="num">18</td><td class="num">$89,163</td><td class="num">-$0</td><td class="num">$89,163</td><td class="num">$44,689</td><td class="num">$44,689</td><td class="num">$6,747,983</td></tr></tbody></table>
+  </div>
+  <p class="hint">Month 0 is closing: the origination fee is charged on the full loan amount. A financed fee is advanced at closing; an unfinanced fee is paid from equity.</p>
+</details>
+      <section class="export" aria-labelledby="export-h">
+  <h2 id="export-h">Get this calculator as an Excel workbook</h2>
+  <p>The same method as this page in a live-formula workbook with a 5&times;5 sensitivity table. Blue cells are inputs; works in Excel and Google Sheets.</p>
+  <p><a class="btn primary" href="https://mcginspark.gumroad.com/l/construction-interest-reserve-calculator" rel="noopener">Construction Interest Reserve Calculator (Excel): $39</a></p>
+  <p class="small">Instant download via Gumroad. Refundable within 7 days. Estimates for information only, not lending advice.</p>
+</section>
+    </section>
+  </div>
+  <section class="prose" aria-labelledby="method-h">
+    <h2 id="method-h">Method</h2>
+    <p><strong>Draws.</strong> Project cost is spent over the draw period. Straight-line spends an equal amount each month. The S-curve uses the cumulative share <code>S(x) = 3x&sup2; - 2x&sup3;</code>, where <code>x</code> is the fraction of the draw period elapsed, so spending starts slowly, peaks mid-build and tapers.</p>
+<p><strong>Equity first.</strong> Sponsor equity pays for costs until it is used up; the loan funds every dollar after that. The origination fee is charged at closing on the full loan amount and, if financed, is advanced at closing and accrues interest.</p>
+<p><strong>Interest.</strong> Draws are assumed at the start of each month. Each month accrues <code>rate / 12</code> on the opening balance plus that month's draw (30/360 monthly convention). If interest is funded from the loan, it is advanced from the reserve at month end and compounds; the reserve equals total interest over the term. If not, the sponsor pays interest currently and it is left out of the capitalized cost.</p>
+<p><strong>The circularity.</strong> Total project cost = project cost + fee + reserve. With a target LTC, the loan is a percentage of that total, the fee is a percentage of the loan, and the reserve depends on how much the loan funds and when. The calculator iterates until the reserve and loan each move by less than one hundredth of a cent, then reports the converged figures. Every result is checked against an independent reference model.</p>
+  </section>
+  <section class="prose example" aria-labelledby="ex-h">
+    <h2 id="ex-h">Worked example</h2>
+    <p>A $10,000,000 project, 65% LTC, 8.00% rate, an 18-month term, S-curve draws and a 1.00% fee, with both interest and fee funded from the loan, solves to a $6,747,983 loan with an interest reserve of $314,033 and a fee of $67,480.</p>
+<p>Total project cost including financing is $10,381,513, so the sponsor funds $3,633,529 (35.00%). Because equity goes in first, the loan does not fund a cost draw until month 8.</p>
+    <p class="small">These are the default inputs above; the figures are produced by the same engine that runs the calculator.</p>
+  </section>
+  <section class="prose" aria-labelledby="faq-h">
+    <h2 id="faq-h">Frequently asked questions</h2>
+    <details class="faq"><summary>What is a construction interest reserve?</summary><p>It is a portion of the loan set aside to pay interest during construction, when the property produces little or no income. Each month the lender advances interest from the reserve instead of billing the borrower.</p></details>
+<details class="faq"><summary>Why is the interest reserve circular?</summary><p>If the loan funds its own interest, the reserve makes the loan bigger, a bigger loan accrues more interest, and the fee (a percentage of the loan) grows too. The calculator iterates until the numbers stop moving.</p></details>
+<details class="faq"><summary>S-curve or straight-line draws?</summary><p>Most ground-up projects spend slowly during mobilization, fastest during vertical construction, and slowly during finishes, which is the S-curve shape. Straight-line is simpler and produces a higher reserve, so it is the more conservative assumption.</p></details>
+<details class="faq"><summary>Why does equity-first lower the reserve?</summary><p>Because the loan is not drawn until equity is spent, the balance is outstanding for fewer months. The calculator shows the first month the loan funds costs.</p></details>
+<details class="faq"><summary>Does this include extension periods or lease-up?</summary><p>Set the loan term longer than the draw period to model months after completion when interest still accrues on the fully drawn balance. Extension options and their fees are not modeled separately.</p></details>
+  </section>
+  <section class="prose" aria-labelledby="more-h">
+    <h2 id="more-h">Related calculators</h2>
+    <ul class="xrefs"><li><a class="xref" href="/debt-yield-calculator/">Debt yield calculator</a></li><li><a class="xref" href="/loan-to-cost-calculator/">Loan-to-cost calculator</a></li><li><a class="xref" href="/dscr-loan-sizing-calculator/">DSCR and loan sizing calculator</a></li><li><a class="xref" href="/1099-threshold-checker/">2026 1099 threshold checker</a></li><li><a class="xref" href="/no-tax-on-overtime-tips-calculator/">No Tax on Overtime and Tips Calculator (2025-2028)</a></li></ul>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer"><strong>Estimates for information only, not financial, lending or investment advice.</strong></p>
+    <p>Exports are calculator software output: a report of your own inputs and results. Not a loan offer, pre-qualification, lending advice or mortgage consulting. Exports are refundable within 7 days, no questions asked.</p>
+    <p class="legend" aria-label="Color legend">
+      <span class="sw sw-input">Blue text</span> inputs
+      <span class="sw sw-key">Yellow fill</span> key assumptions
+      <span class="sw sw-calc">Black</span> calculated
+      <span class="sw sw-link">Green</span> cross-references
+    </p>
+    <p class="small">&copy; 2026 Lender Ready Models. Calculations run in your browser; inputs are sent only if you buy an export.</p>
+  </div>
+</footer>
+</body>
+</html>

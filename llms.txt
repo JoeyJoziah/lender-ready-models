@@ -33,3 +33,11 @@
 - Format: .xlsx for Excel 2016 or later, or LibreOffice. Nothing locked or hidden.
 - Refunds: email within 14 days of purchase if a template does not do what its listing says. eFinancialModels purchases follow that marketplace's terms.
 - Support: thehelp@inkboxmail.com
+
+## Free calculators
+- https://lender-ready-models.onrender.com/no-tax-on-overtime-tips-calculator/
+- https://lender-ready-models.onrender.com/1099-threshold-checker/
+- https://lender-ready-models.onrender.com/dscr-loan-sizing-calculator/
+- https://lender-ready-models.onrender.com/debt-yield-calculator/
+- https://lender-ready-models.onrender.com/loan-to-cost-calculator/
+- https://lender-ready-models.onrender.com/construction-interest-reserve-calculator/
