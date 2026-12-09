@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSCR Loan Calculator for Rental Properties | Lender Ready Models</title>
+<meta name="description" content="Free DSCR loan calculator for investment properties: rent divided by PITIA, the largest loan at your lender's minimum DSCR, and the rent you need to qualify.">
+<link rel="canonical" href="https://lender-ready-models.onrender.com/dscr-rental-loan-calculator/">
+<meta name="theme-color" content="#102A43">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lender Ready Models">
+<meta property="og:title" content="DSCR Loan Calculator for Rental Properties | Lender Ready Models">
+<meta property="og:description" content="Free DSCR loan calculator for investment properties: rent divided by PITIA, the largest loan at your lender's minimum DSCR, and the rent you need to qualify.">
+<meta property="og:url" content="https://lender-ready-models.onrender.com/dscr-rental-loan-calculator/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is DSCR calculated on a rental property loan?", "acceptedAnswer": {"@type": "Answer", "text": "Monthly rent divided by PITIA: principal, interest, property taxes, insurance and any HOA dues. A DSCR of 1.20x means the rent is 20% more than the payment."}}, {"@type": "Question", "name": "What DSCR do lenders require?", "acceptedAnswer": {"@type": "Answer", "text": "It varies by lender and program. Many residential DSCR programs ask for 1.00x to 1.25x, and some allow lower ratios with a larger down payment or a higher rate."}}, {"@type": "Question", "name": "Which rent does the lender use?", "acceptedAnswer": {"@type": "Answer", "text": "Usually the lower of the signed lease and the appraiser's market rent estimate (Fannie Mae Form 1007), though some lenders use one or the other."}}, {"@type": "Question", "name": "Does an interest-only loan help DSCR?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Interest-only payments are lower than amortizing payments, so the same rent supports a higher DSCR or a larger loan."}}, {"@type": "Question", "name": "Is this the same as commercial DSCR?", "acceptedAnswer": {"@type": "Answer", "text": "No. Commercial lenders use annual net operating income after vacancy and all operating expenses, divided by annual debt service."}}, {"@type": "Question", "name": "Does the calculator include repairs and vacancy?", "acceptedAnswer": {"@type": "Answer", "text": "No. Residential DSCR loans usually test rent against PITIA only; your actual cash flow will be lower once repairs, vacancy and management are paid."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"DSCR Loan Calculator for Rental Properties","url":"https://lender-ready-models.onrender.com/dscr-rental-loan-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<link rel="stylesheet" href="/assets/style-DpcaDVgt.css">
+</head>
+<body data-calc="dscr-rental-loan-calculator">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><rect x="1.5" y="1.5" width="29" height="29" rx="3" fill="#102A43"/><path d="M7 10h18M7 16h18M7 22h11" stroke="#FFF2CC" stroke-width="2"/><path d="M21 19.5l2.5 2.5 4-5" stroke="#7FD18B" stroke-width="2" fill="none"/></svg><span>Lender Ready Models</span></a>
+    <nav aria-label="Calculators"><ul><li><a href="/debt-yield-calculator/">Debt yield</a></li><li><a href="/loan-to-cost-calculator/">Loan-to-cost</a></li><li><a href="/construction-interest-reserve-calculator/">Interest reserve</a></li><li><a href="/dscr-loan-sizing-calculator/">DSCR and loan sizing</a></li><li><a href="/1099-threshold-checker/">1099 checker</a></li><li><a href="/no-tax-on-overtime-tips-calculator/">Overtime &amp; tips</a></li><li><a href="/salt-deduction-cap-calculator/">SALT cap</a></li><li><a href="/senior-deduction-calculator/">Senior deduction</a></li><li><a href="/car-loan-interest-deduction-calculator/">Car loan interest</a></li><li><a href="/1031-exchange-deadline-calculator/">1031 deadlines</a></li><li><a href="/rental-property-calculator/">Rental property</a></li><li><a href="/estimated-tax-safe-harbor-calculator/">Estimated tax</a></li><li><a href="/self-employment-tax-calculator/">Self-employment tax</a></li><li><a href="/dscr-rental-loan-calculator/">DSCR rental loan</a></li><li><a href="/dscr-rental-loan-calculator/" aria-current="page">DSCR rental loan</a></li></ul></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <h1>DSCR Loan Calculator for Rental Properties</h1>
+  <p class="lede">A DSCR loan qualifies an investment property on its rent, not your income: the lender divides monthly rent by PITIA (principal, interest, taxes, insurance and HOA dues). Enter the price, rent and loan terms to get the DSCR, the largest loan that meets your lender's minimum, and the rent you need.</p>
+  <div class="tax-note" role="note"><strong>Estimates for information only, not a loan offer or lending advice.</strong> Lender rules differ; confirm with your lender.</div>
+  <div class="calc-grid">
+    <section class="sheet inputs-sheet" aria-labelledby="in-h">
+      <h2 id="in-h" class="sheet-tab">Inputs</h2>
+      <form id="calc-form" novalidate>
+<div class="field"><label for="f-price">Purchase price (or appraised value)</label><span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-price" type="text" inputmode="decimal" class="input key" value="350000"></span></div>
+<div class="field"><label for="f-rent">Monthly rent (lease or appraiser market rent)</label><span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-rent" type="text" inputmode="decimal" class="input key" value="2800"></span></div>
+<div class="field"><label for="f-ltv">Loan-to-value</label><span class="adorn"><input id="f-ltv" type="text" inputmode="decimal" class="input" value="75"><span class="post" aria-hidden="true">%</span></span></div>
+<div class="field"><label for="f-rate">Interest rate</label><span class="adorn"><input id="f-rate" type="text" inputmode="decimal" class="input" value="7.5"><span class="post" aria-hidden="true">%</span></span></div>
+<div class="field"><label for="f-type">Payment type</label><select id="f-type" class="input"><option value="amort" selected>30-year amortizing</option><option value="io">Interest-only</option></select></div>
+<div class="field"><label for="f-tax">Property taxes, per year</label><span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-tax" type="text" inputmode="decimal" class="input" value="4200"></span></div>
+<div class="field"><label for="f-ins">Insurance, per year</label><span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-ins" type="text" inputmode="decimal" class="input" value="1800"></span></div>
+<div class="field"><label for="f-hoa">HOA dues, per month <span class="opt">(optional)</span></label><span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-hoa" type="text" inputmode="decimal" class="input" value="0"></span></div>
+<div class="field"><label for="f-min">Lender minimum DSCR</label><select id="f-min" class="input"><option value="1.00" selected>1.00x</option><option value="1.10">1.10x</option><option value="1.20">1.20x</option><option value="1.25">1.25x</option></select><p class="hint">Programs differ; check your lender.</p></div>
+      </form>
+    </section>
+    <section class="sheet results-sheet" aria-labelledby="out-h">
+      <h2 id="out-h" class="sheet-tab">Results</h2>
+      <p class="form-errors" id="form-errors" role="alert"></p>
+      <div id="results" aria-live="polite"><table class="ledger results"><caption class="sr-only">Results</caption><tbody id="rows"></tbody></table><ul class="notices" id="notes"></ul></div>
+      <section class="export" aria-labelledby="export-h">
+        <h2 id="export-h">Need the full underwriting?</h2>
+        <p>We build lender-style models to your numbers: rent comps, PITIA, DSCR at several rates and LTVs, cash-out refinance sizing and a multi-property portfolio view.</p>
+        <p><a class="btn primary" href="https://buy.stripe.com/cNi00k2fo2cO44Bf9XgIo03" rel="noopener">Tailoring Sprint, 72 hours: $149</a> <a class="btn" href="https://buy.stripe.com/aFa8wQaLUg3EeJf5zngIo02" rel="noopener">Custom Build, 5 business days: $349</a></p>
+        <p class="small">Paid up front by card, Apple Pay, Google Pay, Link or Cash App. After payment, email your files to thehelp@inkboxmail.com. Modeling work only, not a loan offer, lending or investment advice.</p>
+      </section>
+    </section>
+  </div>
+  <section class="prose" aria-labelledby="how-h">
+    <h2 id="how-h">How it works</h2>
+    <p><strong>PITIA.</strong> Monthly principal and interest (or interest only), plus one twelfth of annual property taxes and insurance, plus HOA dues.</p><p><strong>DSCR</strong> = monthly rent / PITIA. At 1.00x the rent just covers the payment.</p><p><strong>Largest loan.</strong> The payment the rent supports at the minimum DSCR is rent / minimum - taxes, insurance and HOA; dividing that by the payment per dollar of loan gives the most the property can carry.</p><p>This is the residential investor version. Commercial DSCR uses annual NOI after all operating expenses; see the <a href="/dscr-loan-sizing-calculator/">DSCR and loan sizing calculator</a>.</p>
+  </section>
+  <section class="prose example" aria-labelledby="ex-h">
+    <h2 id="ex-h">Worked example</h2>
+    <p>A $350,000 single-family rental with $2,800 of rent, 75% LTV at 7.5% on a 30-year schedule. The $262,500 loan costs $1,835 a month; taxes and insurance add $500, so PITIA is $2,335 and DSCR is 1.20x.</p><p>At a 1.25x minimum the rent supports a loan of about $248,851 (71.1% LTV), or the rent would need to be about $2,919 for the full loan.</p>
+  </section>
+  <section class="prose" aria-labelledby="faq-h">
+    <h2 id="faq-h">Frequently asked questions</h2>
+    <details class="faq"><summary>How is DSCR calculated on a rental property loan?</summary><p>Monthly rent divided by PITIA: principal, interest, property taxes, insurance and any HOA dues. A DSCR of 1.20x means the rent is 20% more than the payment.</p></details><details class="faq"><summary>What DSCR do lenders require?</summary><p>It varies by lender and program. Many residential DSCR programs ask for 1.00x to 1.25x, and some allow lower ratios with a larger down payment or a higher rate.</p></details><details class="faq"><summary>Which rent does the lender use?</summary><p>Usually the lower of the signed lease and the appraiser's market rent estimate (Fannie Mae Form 1007), though some lenders use one or the other.</p></details><details class="faq"><summary>Does an interest-only loan help DSCR?</summary><p>Yes. Interest-only payments are lower than amortizing payments, so the same rent supports a higher DSCR or a larger loan.</p></details><details class="faq"><summary>Is this the same as commercial DSCR?</summary><p>No. Commercial lenders use annual net operating income after vacancy and all operating expenses, divided by annual debt service.</p></details><details class="faq"><summary>Does the calculator include repairs and vacancy?</summary><p>No. Residential DSCR loans usually test rent against PITIA only; your actual cash flow will be lower once repairs, vacancy and management are paid.</p></details>
+  </section>
+  <section class="prose" aria-labelledby="src-h">
+    <h2 id="src-h">Sources (as of 2026-12-09)</h2>
+    <ul><li><a href="/debt-yield-vs-dscr-vs-ltv-how-lenders-size-a-loan" rel="noopener">Debt yield vs DSCR vs LTV: how lenders size a loan</a></li><li><a href="/interest-only-period-dscr-what-lenders-actually-test" rel="noopener">Interest-only period DSCR: what lenders actually test</a></li></ul>
+    <p class="small">Estimates for information only, not a loan offer or lending advice.</p>
+  </section>
+  <section class="prose" aria-labelledby="more-h">
+    <h2 id="more-h">Other calculators</h2>
+    <ul class="xrefs"><li><a class="xref" href="/rental-property-calculator/">Rental property calculator</a></li><li><a class="xref" href="/dscr-loan-sizing-calculator/">DSCR and loan sizing calculator (commercial)</a></li><li><a class="xref" href="/1031-exchange-deadline-calculator/">1031 exchange deadline calculator</a></li></ul>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer"><strong>Estimates for information only, not tax, financial, lending or investment advice.</strong></p>
+    <p class="small">&copy; 2026 Lender Ready Models. Calculations run in your browser; nothing you enter is sent anywhere.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  function $(i){return document.getElementById(i);}
+  function num(i){var v=parseFloat(String($(i).value).replace(/[$,%\s]/g,''));return isFinite(v)?v:NaN;}
+  function usd(v){return (v<0?'-':'')+'$'+Math.round(Math.abs(v)).toLocaleString('en-US');}
+  function show(rows,notes){$('rows').innerHTML=rows.map(function(r){return '<tr'+(r[2]?' class="strong"':'')+'><th scope="row">'+r[0]+'</th><td class="calc num">'+r[1]+'</td></tr>';}).join('');$('notes').innerHTML=notes.map(function(x){return '<li>'+x+'</li>';}).join('');}
+  function calc(){
+    var g=function(i){var v=num(i);return isNaN(v)?0:v;};
+    var price=num('f-price'),rent=num('f-rent');
+    if(!(price>0)||!(rent>0)){$('form-errors').textContent='Enter the price and the monthly rent.';return;}
+    $('form-errors').textContent='';
+    var loan=price*g('f-ltv')/100,r=g('f-rate')/1200,io=$('f-type').value==='io',f=io?r:(r>0?r/(1-Math.pow(1+r,-360)):1/360),pi=loan*f,ti=(g('f-tax')+g('f-ins'))/12,hoa=g('f-hoa'),pitia=pi+ti+hoa,dscr=rent/pitia,min=+$('f-min').value;
+    var maxpi=rent/min-ti-hoa,maxloan=maxpi>0?maxpi/f:0,cap=Math.min(loan,maxloan),beRent=pitia*min,notes=[];
+    if(dscr<min)notes.push('Below the '+min.toFixed(2)+'x minimum: at this rent the loan would be cut to about '+usd(maxloan)+' ('+(maxloan/price*100).toFixed(1)+'% LTV), or the rent would need to be '+usd(beRent)+' a month.');
+    else notes.push('Meets the '+min.toFixed(2)+'x minimum.');
+    notes.push('Lenders differ in what they count: some use the lease, others the appraiser\'s market rent (Form 1007), and some add a vacancy or management haircut.');
+    notes.push('Estimates for information only, not a loan offer or lending advice.');
+    show([['Loan amount',usd(loan)],['Principal and interest, per month',usd(pi)],['Taxes and insurance, per month',usd(ti)],['HOA, per month',usd(hoa)],['PITIA, per month',usd(pitia)],['DSCR (rent / PITIA)',dscr.toFixed(2)+'x',1],['Monthly cash flow before repairs and vacancy',usd(rent-pitia)],['Largest loan at the minimum DSCR',usd(maxloan),1],['Rent needed for the full loan',usd(beRent)]],notes);
+  }
+  $('calc-form').addEventListener('input',calc);$('calc-form').addEventListener('change',calc);calc();
+})();
+</script>
+<script src="https://gumroad.com/js/gumroad.js" defer></script>
+</body>
+</html>
