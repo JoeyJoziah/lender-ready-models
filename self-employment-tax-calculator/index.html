@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-Employment Tax Calculator (2025 and 2026) | Lender Ready Models</title>
+<meta name="description" content="Free self-employment tax calculator for 2025 and 2026: 15.3% on 92.35% of profit, the $184,500 Social Security wage base for 2026, W-2 wages, Additional Medicare Tax and the half-SE-tax deduction.">
+<link rel="canonical" href="https://lender-ready-models.onrender.com/self-employment-tax-calculator/">
+<meta name="theme-color" content="#102A43">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lender Ready Models">
+<meta property="og:title" content="Self-Employment Tax Calculator (2025 and 2026) | Lender Ready Models">
+<meta property="og:description" content="Free self-employment tax calculator for 2025 and 2026: 15.3% on 92.35% of profit, the $184,500 Social Security wage base for 2026, W-2 wages, Additional Medicare Tax and the half-SE-tax deduction.">
+<meta property="og:url" content="https://lender-ready-models.onrender.com/self-employment-tax-calculator/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the self-employment tax rate for 2026?", "acceptedAnswer": {"@type": "Answer", "text": "15.3% of net earnings from self-employment: 12.4% Social Security on earnings up to $184,500 and 2.9% Medicare on all of it, plus 0.9% Additional Medicare Tax on earnings above $200,000 ($250,000 joint, $125,000 married filing separately)."}}, {"@type": "Question", "name": "Why is self-employment tax figured on 92.35% of profit?", "acceptedAnswer": {"@type": "Answer", "text": "Because an employer would deduct its half of Social Security and Medicare before paying wages. Multiplying by 92.35% (100% minus 7.65%) puts self-employed people on the same footing."}}, {"@type": "Question", "name": "Do I owe self-employment tax on a small side business?", "acceptedAnswer": {"@type": "Answer", "text": "Only if your net earnings from self-employment are $400 or more for the year."}}, {"@type": "Question", "name": "How do W-2 wages affect self-employment tax?", "acceptedAnswer": {"@type": "Answer", "text": "Wages subject to Social Security count toward the same wage base, so if you also have a job, less of your self-employment income is subject to the 12.4% part."}}, {"@type": "Question", "name": "Is self-employment tax deductible?", "acceptedAnswer": {"@type": "Answer", "text": "Half of it is, as an adjustment to income on Schedule 1. It lowers income tax but not the self-employment tax itself."}}, {"@type": "Question", "name": "How do I pay self-employment tax during the year?", "acceptedAnswer": {"@type": "Answer", "text": "Through quarterly estimated tax payments (Form 1040-ES), together with your income tax, or by increasing withholding from a W-2 job."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Self-Employment Tax Calculator (2025 and 2026)","url":"https://lender-ready-models.onrender.com/self-employment-tax-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<link rel="stylesheet" href="/assets/style-DpcaDVgt.css">
+</head>
+<body data-calc="self-employment-tax-calculator">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><rect x="1.5" y="1.5" width="29" height="29" rx="3" fill="#102A43"/><path d="M7 10h18M7 16h18M7 22h11" stroke="#FFF2CC" stroke-width="2"/><path d="M21 19.5l2.5 2.5 4-5" stroke="#7FD18B" stroke-width="2" fill="none"/></svg><span>Lender Ready Models</span></a>
+    <nav aria-label="Calculators"><ul><li><a href="/debt-yield-calculator/">Debt yield</a></li><li><a href="/loan-to-cost-calculator/">Loan-to-cost</a></li><li><a href="/construction-interest-reserve-calculator/">Interest reserve</a></li><li><a href="/dscr-loan-sizing-calculator/">DSCR and loan sizing</a></li><li><a href="/1099-threshold-checker/">1099 checker</a></li><li><a href="/no-tax-on-overtime-tips-calculator/">Overtime &amp; tips</a></li><li><a href="/salt-deduction-cap-calculator/">SALT cap</a></li><li><a href="/senior-deduction-calculator/">Senior deduction</a></li><li><a href="/car-loan-interest-deduction-calculator/">Car loan interest</a></li><li><a href="/1031-exchange-deadline-calculator/">1031 deadlines</a></li><li><a href="/rental-property-calculator/">Rental property</a></li><li><a href="/estimated-tax-safe-harbor-calculator/">Estimated tax</a></li><li><a href="/self-employment-tax-calculator/" aria-current="page">Self-employment tax</a></li></ul></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <h1>Self-Employment Tax Calculator (2025 and 2026)</h1>
+  <p class="lede">Self-employed people pay both halves of Social Security and Medicare: 15.3% on 92.35% of net profit, with the 12.4% Social Security part stopping at the wage base ($184,500 for 2026). Enter your profit to see your self-employment tax, the deduction for half of it, and what to set aside each quarter.</p>
+  <div class="tax-note" role="note"><strong>Estimate only, not tax advice.</strong> Federal only. Optional methods, farm income and church employee income are not covered.</div>
+  <div class="calc-grid">
+    <section class="sheet inputs-sheet" aria-labelledby="in-h">
+      <h2 id="in-h" class="sheet-tab">Inputs</h2>
+      <form id="calc-form" novalidate>
+<div class="field"><label for="f-year">Tax year</label><select id="f-year" class="input"><option value="2025">2025</option><option value="2026" selected>2026</option></select></div>
+<div class="field"><label for="f-profit">Net profit from self-employment</label><span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-profit" type="text" inputmode="decimal" class="input key" value="90000"></span><p class="hint">Schedule C line 31, plus partnership self-employment income.</p></div>
+<div class="field"><label for="f-w2">W-2 wages <span class="opt">(optional)</span></label><span class="adorn"><span class="pre" aria-hidden="true">$</span><input id="f-w2" type="text" inputmode="decimal" class="input" value="0"></span><p class="hint">Wages subject to Social Security and Medicare tax. They use up the Social Security wage base first.</p></div>
+<div class="field"><label for="f-status">Filing status</label><select id="f-status" class="input"><option value="single" selected>Single</option><option value="mfj">Married filing jointly</option><option value="hoh">Head of household</option><option value="mfs">Married filing separately</option></select></div>
+<div class="field"><label for="f-rate">Your marginal federal income tax rate</label><select id="f-rate" class="input"><option value="10">10%</option><option value="12">12%</option><option value="22" selected>22%</option><option value="24">24%</option><option value="32">32%</option><option value="35">35%</option><option value="37">37%</option></select><p class="hint">Used only to value the half-SE-tax deduction.</p></div>
+      </form>
+    </section>
+    <section class="sheet results-sheet" aria-labelledby="out-h">
+      <h2 id="out-h" class="sheet-tab">Results</h2>
+      <p class="form-errors" id="form-errors" role="alert"></p>
+      <div id="results" aria-live="polite"><table class="ledger results"><caption class="sr-only">Results</caption><tbody id="rows"></tbody></table><ul class="notices" id="notes"></ul></div>
+      <section class="export" aria-labelledby="export-h">
+        <h2 id="export-h">Next: your quarterly payments</h2>
+        <p>Self-employment tax is paid through estimated tax. Use the <a href="/estimated-tax-safe-harbor-calculator/">estimated tax safe harbor calculator</a> to see what to pay each quarter to avoid the underpayment penalty. An Excel version of this calculator is being added to the store.</p>
+      </section>
+    </section>
+  </div>
+  <section class="prose" aria-labelledby="how-h">
+    <h2 id="how-h">How it works</h2>
+    <p><strong>Net earnings.</strong> Multiply net profit by <code>92.35%</code>. Under $400 of net earnings, no self-employment tax is due.</p><p><strong>Social Security, 12.4%.</strong> Applies to net earnings up to the wage base: <code>$176,100</code> for 2025, <code>$184,500</code> for 2026. W-2 wages subject to Social Security use up the base first.</p><p><strong>Medicare, 2.9%.</strong> On all net earnings, with no cap.</p><p><strong>Additional Medicare Tax, 0.9%.</strong> On net earnings above $200,000 ($250,000 married filing jointly, $125,000 married filing separately), with the threshold reduced by your Medicare wages. It is figured on Form 8959.</p><p><strong>Deduction.</strong> Half of self-employment tax (not the 0.9% tax) is deducted on Schedule 1, which lowers income tax.</p>
+  </section>
+  <section class="prose example" aria-labelledby="ex-h">
+    <h2 id="ex-h">Worked example</h2>
+    <p>A single freelancer with $90,000 of net profit in 2026 and no W-2 job. Net earnings are $83,115. Social Security tax is 12.4% of that, $10,306; Medicare is 2.9%, $2,410. Self-employment tax is $12,717.</p><p>Half of it, $6,358, is deductible, which saves about $1,399 of income tax at a 22% rate. Setting aside $3,179 a quarter covers the self-employment tax; income tax comes on top.</p>
+  </section>
+  <section class="prose" aria-labelledby="faq-h">
+    <h2 id="faq-h">Frequently asked questions</h2>
+    <details class="faq"><summary>What is the self-employment tax rate for 2026?</summary><p>15.3% of net earnings from self-employment: 12.4% Social Security on earnings up to $184,500 and 2.9% Medicare on all of it, plus 0.9% Additional Medicare Tax on earnings above $200,000 ($250,000 joint, $125,000 married filing separately).</p></details><details class="faq"><summary>Why is self-employment tax figured on 92.35% of profit?</summary><p>Because an employer would deduct its half of Social Security and Medicare before paying wages. Multiplying by 92.35% (100% minus 7.65%) puts self-employed people on the same footing.</p></details><details class="faq"><summary>Do I owe self-employment tax on a small side business?</summary><p>Only if your net earnings from self-employment are $400 or more for the year.</p></details><details class="faq"><summary>How do W-2 wages affect self-employment tax?</summary><p>Wages subject to Social Security count toward the same wage base, so if you also have a job, less of your self-employment income is subject to the 12.4% part.</p></details><details class="faq"><summary>Is self-employment tax deductible?</summary><p>Half of it is, as an adjustment to income on Schedule 1. It lowers income tax but not the self-employment tax itself.</p></details><details class="faq"><summary>How do I pay self-employment tax during the year?</summary><p>Through quarterly estimated tax payments (Form 1040-ES), together with your income tax, or by increasing withholding from a W-2 job.</p></details>
+  </section>
+  <section class="prose" aria-labelledby="src-h">
+    <h2 id="src-h">Sources (as of 2026-12-09)</h2>
+    <ul><li><a href="https://www.irs.gov/pub/irs-pdf/f1040sse.pdf" rel="noopener">Schedule SE (Form 1040), 2026 (irs.gov, PDF)</a></li><li><a href="https://www.ssa.gov/oact/cola/cbb.html" rel="noopener">Contribution and benefit base, 2026 (ssa.gov)</a></li><li><a href="https://www.irs.gov/forms-pubs/about-form-8959" rel="noopener">Form 8959, Additional Medicare Tax (irs.gov)</a></li></ul>
+    <p class="small">Estimate only, not tax advice.</p>
+  </section>
+  <section class="prose" aria-labelledby="more-h">
+    <h2 id="more-h">Other calculators</h2>
+    <ul class="xrefs"><li><a class="xref" href="/estimated-tax-safe-harbor-calculator/">Estimated tax safe harbor calculator</a></li><li><a class="xref" href="/1099-threshold-checker/">2026 1099 threshold checker</a></li><li><a class="xref" href="/no-tax-on-overtime-tips-calculator/">No tax on overtime and tips calculator</a></li></ul>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer"><strong>Estimates for information only, not tax, financial, lending or investment advice.</strong></p>
+    <p class="small">&copy; 2026 Lender Ready Models. Calculations run in your browser; nothing you enter is sent anywhere.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  function $(i){return document.getElementById(i);}
+  function num(i){var v=parseFloat(String($(i).value).replace(/[$,%\s]/g,''));return isFinite(v)?v:NaN;}
+  function usd(v){return (v<0?'-':'')+'$'+Math.round(Math.abs(v)).toLocaleString('en-US');}
+  function show(rows,notes){$('rows').innerHTML=rows.map(function(r){return '<tr'+(r[2]?' class="strong"':'')+'><th scope="row">'+r[0]+'</th><td class="calc num">'+r[1]+'</td></tr>';}).join('');$('notes').innerHTML=notes.map(function(x){return '<li>'+x+'</li>';}).join('');}
+  function calc(){
+    var p=num('f-profit'),w=num('f-w2');w=isNaN(w)||w<0?0:w;
+    if(isNaN(p)){$('form-errors').textContent='Enter your net profit.';return;}
+    $('form-errors').textContent='';
+    var yr=+$('f-year').value,st=$('f-status').value,rate=+$('f-rate').value/100,ne=p>0?p*0.9235:p,on=ne>=400,base=yr>=2026?184500:176100,left=Math.max(0,base-w);
+    var ss=on?0.124*Math.min(ne,left):0,med=on?0.029*ne:0,se=ss+med,ded=se/2,th=st==='mfj'?250000:(st==='mfs'?125000:200000),amt=on?0.009*Math.max(0,ne-Math.max(0,th-w)):0,tot=se+amt,notes=[];
+    if(!on)notes.push('Net earnings under $400: no self-employment tax.');
+    if(on&&ne>left)notes.push('Your earnings pass the '+yr+' Social Security wage base of '+usd(base)+(w>0?' (after your W-2 wages)':'')+'; above it only the 2.9% Medicare part applies.');
+    if(amt>0)notes.push('Additional Medicare Tax (0.9%) is reported on Form 8959 and is not part of the half-SE-tax deduction.');
+    notes.push('Self-employment tax is on top of income tax. The deduction for half of it lowers income tax only.');
+    show([['Net earnings from self-employment (92.35%)',usd(ne)],['Social Security part (12.4%)',usd(ss)],['Medicare part (2.9%)',usd(med)],['Self-employment tax',usd(se),1],['Additional Medicare Tax (0.9%)',usd(amt)],['Total self-employment taxes',usd(tot),1],['Deduction for half of SE tax',usd(ded)],['Income tax saved by that deduction (estimate)',usd(ded*rate)],['Effective SE tax rate on profit',p>0?(tot/p*100).toFixed(1)+'%':'n/a'],['Quarterly set-aside for SE tax alone',usd(tot/4),1]],notes);
+  }
+  $('calc-form').addEventListener('input',calc);$('calc-form').addEventListener('change',calc);calc();
+})();
+</script>
+<script src="https://gumroad.com/js/gumroad.js" defer></script>
+</body>
+</html>
